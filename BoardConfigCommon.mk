@@ -187,3 +187,4 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 
 # Inherit the proprietary files
 include vendor/asus/sdm660-common/BoardConfigVendor.mk
+BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
